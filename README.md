@@ -1,38 +1,63 @@
+**Português** · [English](README.en.md)
+
 # Formulário com validação em JavaScript
 
-Uma página de cadastro criada como exercício de HTML, CSS e JavaScript. O projeto foi desenvolvido acompanhando um vídeo tutorial de **Felipe Rocha**, do **FullStack Club**.
+Página de cadastro que confere os campos no navegador e mostra, ao lado de cada um, se está certo ou o que precisa ser corrigido.
 
-## O que o formulário faz
+Projeto de estudo, desenvolvido acompanhando um vídeo de **Felipe Rocha**, do **Full Stack Club**.
 
-Ao clicar em **Enviar**, o JavaScript verifica os quatro campos:
+## Regras de validação
 
-| Campo                | Regra                                         |
-| -------------------- | --------------------------------------------- |
-| Nome de usuário      | Não pode estar vazio                          |
-| Email                | Deve estar preenchido e ter um formato válido |
-| Senha                | Deve ter pelo menos 7 caracteres              |
-| Confirmação de senha | Deve ser igual à senha                        |
+A verificação acontece ao clicar em **Enviar**:
 
-Cada campo recebe uma indicação visual de sucesso ou uma mensagem de erro. Quando todos estão válidos, o projeto registra uma mensagem no console do navegador.
+| Campo | Regra |
+| --- | --- |
+| Nome de usuário | Não pode ficar vazio |
+| Email | Precisa ter um formato válido |
+| Senha | Precisa ter pelo menos 7 caracteres |
+| Confirmação de senha | Precisa ser igual à senha |
 
-> Este é um projeto de prática. O formulário não cria contas nem envia informações para um servidor.
+Quando todos os campos passam, o projeto registra uma mensagem no console do navegador. Ele **não** cria contas nem envia dados para um servidor.
 
-## Como usar
+## Tecnologias
 
-1. Abra `index.html` no navegador.
-2. Preencha os campos e clique em **Enviar**.
-3. Corrija os campos sinalizados, se necessário.
+HTML5 · CSS3 · JavaScript · Font Awesome · Google Fonts
 
-Não há instalação ou configuração inicial. A fonte Poppins e os ícones Font Awesome dependem de conexão com a internet para carregar.
+## Como executar
 
-## Arquivos do projeto
+Não há nada para instalar. Clone o repositório e abra o `index.html` no navegador:
+
+```bash
+git clone https://github.com/eubastosdev/estudos_formulario.git
+```
+
+Os ícones e a fonte precisam de internet para carregar.
+
+## Estrutura
 
 ```text
-index.html   Estrutura do formulário
-styles.css   Aparência da página e dos estados de validação
-scripts.js   Verificação dos campos e mensagens
+index.html    Campos do formulário
+styles.css    Aparência e estados de erro e sucesso
+scripts.js    Regras de validação e mensagens
 ```
+
+## O que pratiquei
+
+- Interceptar o envio com `preventDefault()`
+- Ler e comparar valores dos campos
+- Validar email com expressão regular
+- Mostrar erro e sucesso trocando classes CSS
+
+## Próximos passos
+
+- [ ] Validar cada campo enquanto a pessoa digita
+- [ ] Recusar nomes formados só por espaços
+- [ ] Anunciar os erros a leitores de tela com `aria-invalid` e `aria-describedby`
 
 ## Créditos
 
-Projeto desenvolvido a partir de um vídeo tutorial de **Felipe Rocha**, do **FullStack Club**.
+Desenvolvido a partir de um vídeo de **Felipe Rocha**, do **Full Stack Club**.
+
+## Autor
+
+**Luiz** · [GitHub](https://github.com/eubastosdev) · [LinkedIn](https://www.linkedin.com/in/luiz-pereira-3803a4335)
